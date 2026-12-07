@@ -1,5 +1,9 @@
+Failed to create stream fd: Operation not permitted
+Failed to create stream fd: Operation not permitted
+Failed to create stream fd: Operation not permitted
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import mosaicWordmark from '../assets/mosaic-wordmark-color.svg?url';
 ---
 
 <BaseLayout title="RNA Productions">
@@ -25,7 +29,12 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 				We're a locally-founded production and digital agency offering end-to-end 
 				solutions: <b>video production</b>, <b>eCourse content creation</b>, 
 				<b>event management</b>, and <b>web development</b> services.
+				Through <b>Mosaic</b>, our Mumbai studio, we create <b>AI imagery</b> for e-commerce brands.
 			</p>
+
+			<a class="mt-6 inline-block" href="https://www.linkedin.com/company/mosaic-ecom/">
+				<img src={mosaicWordmark} width="439" height="90" class="h-auto w-32" alt="Mosaic on LinkedIn" />
+			</a>
 		</div>
 	</section>
 </BaseLayout>
